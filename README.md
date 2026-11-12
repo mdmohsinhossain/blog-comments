@@ -2,7 +2,7 @@
 
 > GitHub Discussions-powered comments for [mdmohsinhossain.github.io](https://mdmohsinhossain.github.io)
 
-This repository exists solely to host **GitHub Discussions** for the comment systems on [Md Mohsin Hossain's](https://mdmohsinhossain.github.io) public sites — the academic blog and the Windows to Linux guide.
+This repository exists solely to host **GitHub Discussions** for the comment systems on [Md Mohsin Hossain's](https://mdmohsinhossain.github.io) public sites — the academic blog and Switchboard (windows and Linux transition related site).
 
 <!--
 Comments are powered by [giscus](https://giscus.app) — a lightweight, privacy-respecting, open-source comments widget built on top of GitHub Discussions.
@@ -25,7 +25,7 @@ No tracking, no cookies, no third-party ads — just GitHub.
 | Category        | Used by                                              | Format               |
 | --------------- | ---------------------------------------------------- | -------------------- |
 | Announcements   | [Academic blog](https://mdmohsinhossain.github.io/blog/) | Announcement (write-protected) |
-| Linux Guide     | [Windows to Linux Guide](https://mdmohsinhossain.github.io/windows-to-linux-guide/) | Open-ended discussion |
+| Switchboard     | [Switchboard](https://mdmohsinhossain.github.io/switchboard/) | Open-ended discussion |
 
 Each site maps to its own category so comments stay isolated — blog post comments never mix with guide comments.
 
@@ -66,7 +66,7 @@ The giscus widget is in `src/components/GiscusComments.astro` of the guide repos
 | Setting             | Value                                    |
 | ------------------- | ---------------------------------------- |
 | Repository          | `mdmohsinhossain/blog-comments`          |
-| Discussion category | Linux Guide                              |
+| Discussion category | Switchboard                              |
 | Mapping             | `pathname` (strict)                      |
 | Reactions           | Enabled                                  |
 | Lazy loading        | Enabled                                  |
@@ -80,7 +80,7 @@ The giscus widget is in `src/components/GiscusComments.astro` of the guide repos
 This repository does not accept pull requests or code contributions — it is not a software project. If you have feedback:
 
 - **Blog posts** — open a Discussion in the [Announcements](../../discussions/categories/announcements) category or visit the [contact page](https://mdmohsinhossain.github.io/contact).
-- **Linux guides** — leave a comment directly on the relevant guide page, which will create a Discussion in the [Linux Guide](../../discussions/categories/linux-guide) category.
+- **Switchboard** — leave a comment directly on the relevant guide page, which will create a Discussion in the [Switchboard](../../discussions/categories/switchboard) category.
 
 ---
 
